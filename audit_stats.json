@@ -1,0 +1,35 @@
+{
+  "dimensions": {
+    "total_timesteps": 6170,
+    "grid_height": 150,
+    "grid_width": 319,
+    "sequences_available": 6167
+  },
+  "normalization": {
+    "ux_mean": 3.3370389359950132,
+    "ux_std": 0.48055824837317773,
+    "uy_mean": -0.004154629583350294,
+    "uy_std": 0.10608433506297966,
+    "re_normalization": 10000.0
+  },
+  "clipping_threshold": 6.0,
+  "grid_spacing": {
+    "dx": 0.009419592059388452,
+    "dy": 0.009419592059388453,
+    "is_uniform": true
+  },
+  "temporal": {
+    "dt": 0.0002663115845539281,
+    "sampling_rate_hz": 3755.0
+  },
+  "physics": {
+    "delta": 0.049,
+    "reynolds_number": 590000.0,
+    "mean_divergence": 0.021898767364869228
+  },
+  "data_quality": {
+    "nan_count": 0,
+    "inf_count": 0,
+    "temporal_smoothness": 0.036280550075537675
+  }
+}

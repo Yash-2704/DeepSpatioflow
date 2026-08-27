@@ -1,0 +1,39 @@
+
+📋 DATA SUMMARY FOR R-FNO TRAINING
+================================================================================
+
+✓ DATA DIMENSIONS:
+   • Total timesteps: 6170
+   • Grid size: 150 × 319
+   • Sequences available: 6167 (accounting for 3-step history)
+   
+✓ NORMALIZATION PARAMETERS (Use these for R-FNO):
+   • ux_mean: 3.337039 m/s
+   • ux_std:  0.480558 m/s
+   • uy_mean: -0.004155 m/s
+   • uy_std:  0.106084 m/s
+   
+✓ CLIPPING THRESHOLD:
+   • Recommended: 6σ (standard deviations)
+   • This captures 99.9% of data
+   • Outliers clipped: 0.0191%
+   
+✓ DATA QUALITY:
+   • NaN values: 0
+   • Temporal smoothness: 0.036281 m/s change per timestep
+   • Incompressibility: mean |∇·u| = 0.02189877
+   
+✓ GRID INFORMATION:
+   • Δx: 0.009420 m (streamwise spacing)
+   • Δy: 0.009420 m (wall-normal spacing)
+   • Grid is uniform
+   
+✓ TEMPORAL INFORMATION:
+   • Time step: 0.000266 s
+   • Sampling rate: 3755.00 Hz
+   • Boundary layer thickness: 0.049000 m
+   • Reynolds number: 590000.00
+
+================================================================================
+READY FOR R-FNO TRAINING ✓
+================================================================================

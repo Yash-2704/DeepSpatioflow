@@ -1,0 +1,36 @@
+{
+  "data_config": {
+    "h5_file": "/kaggle/input/turbulent-piv/BLexp_Re600/BLexp_Re600.h5",
+    "grid_file": "/kaggle/input/turbulent-piv/BLexp_Re600/BLexp_Re600_grid.h5",
+    "re_number": 600,
+    "total_timesteps": 6170,
+    "grid_height": 150,
+    "grid_width": 319,
+    "sequences_available": 6167
+  },
+  "normalization": {
+    "ux_mean": 3.3370389359950132,
+    "ux_std": 0.48055824837317773,
+    "uy_mean": -0.004154629583350294,
+    "uy_std": 0.10608433506297966,
+    "re_normalization": 10000.0,
+    "clip_threshold": 6.0
+  },
+  "grid_spacing": {
+    "dx": 0.009419592059388452,
+    "dy": 0.009419592059388453
+  },
+  "architecture": {
+    "input_channels": 7,
+    "output_channels": 2,
+    "grid_height": 150,
+    "grid_width": 319
+  },
+  "training": {
+    "batch_size": 16,
+    "num_workers": 2,
+    "train_samples": 4316,
+    "val_samples": 925,
+    "test_samples": 926
+  }
+}
